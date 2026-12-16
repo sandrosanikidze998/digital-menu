@@ -41,3 +41,9 @@ h2 {
 h3 {
     color: #795548;
 }
+#deserts {
+    background-color: #fff0d9;
+    border: 2px solid borwn;
+    border-radius: 15px;
+    padding: 20px;
+}
