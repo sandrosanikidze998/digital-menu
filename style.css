@@ -25,3 +25,19 @@ footer {
 footer p {
     color: white;
 }
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 80%;
+    border-radius: 15px;
+}
+
+h2 {
+    color: darkred;
+    font-size: 28px;
+}
+
+h3 {
+    color: #795548;
+}
