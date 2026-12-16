@@ -41,3 +41,10 @@ h2 {
 h3 {
     color: #795548;
 }
+footer p {
+    color: white;
+}
+footer p, 
+footer h2 {
+    color:white;
+}
