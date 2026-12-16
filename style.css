@@ -41,9 +41,24 @@ h2 {
 h3 {
     color: #795548;
 }
-#deserts {
+#desserts {
     background-color: #fff0d9;
-    border: 2px solid borwn;
+    border: 2px solid brown;
     border-radius: 15px;
     padding: 20px;
+}
+.promo-banner {
+    background-color: darkred;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+.promo-banner h2 {
+    color: gold;
+}
+
+.promo-banner p {
+    color: white;
+    font-weight: bold;
 }
